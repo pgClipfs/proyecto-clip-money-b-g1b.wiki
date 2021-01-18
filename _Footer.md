@@ -1,1 +1,0 @@
-[Excel para organizar estados de las tareas](https://docs.google.com/spreadsheets/d/1OkuE3VpkU0LO0ICoTVZgbKJcTIttuHFMHD5hKTHCrMU/edit#gid=0)
